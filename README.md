@@ -42,7 +42,6 @@ My work focuses on creating maintainable, scalable, and resilient systems by com
 
 * Python
 * Streamlit
-* REST APIs
 * Requests
 * Concurrent Programming
 * ThreadPoolExecutor
