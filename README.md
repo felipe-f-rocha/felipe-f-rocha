@@ -48,13 +48,6 @@ My work focuses on creating maintainable, scalable, and resilient systems by com
 * Generative AI
 * Git & GitHub
 
-### Currently Learning
-
-* Machine Learning
-* Cybersecurity Fundamentals
-* Software Architecture
-* Advanced Open Source Collaboration
-
 ---
 
 ## Open Source
