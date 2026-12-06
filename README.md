@@ -17,7 +17,7 @@ An AI-powered course recommendation platform built for speed and reliability. It
 ---
 
 ### 🛠️ Tech Stack
-
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 * **Languages:** Python
 * **AI & Integrations:** Google Gemini, Generative AI, `Requests`
 * **Tools & Workflow:** Streamlit, Automated Testing, Git & GitHub
@@ -35,3 +35,6 @@ I actively contribute to the Python ecosystem with bug fixes, documentation upda
 * **LinkedIn:** [linkedin.com/in/felipe-fr](https://www.linkedin.com/in/felipe-fr)
 * **Email:** felifr.dev@gmail.com
 * **Repositories:** [github.com/felipe-f-rocha?tab=repositories](https://github.com/felipe-f-rocha?tab=repositories)
+
+[![Codewars Stats](https://github.r2v.ch/codewars?user=felipe-f-rocha&name=true&top_languages=true&theme=dark)](https://www.codewars.com/users/felipe-f-rocha)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Fellipe-F-Rocha?theme=light,dark&font=Karma&ext=heatmap)](https://leetcode.com/u/Fellipe-F-Rocha/)
