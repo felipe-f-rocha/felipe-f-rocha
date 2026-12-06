@@ -27,6 +27,7 @@ An AI-powered course recommendation platform built for speed and reliability. It
 ### 🌍 Open Source
 
 I actively contribute to the Python ecosystem with bug fixes, documentation updates, and code improvements—with merged PRs in community projects such as **Zettlr**.
+
 ---
 
 ### 📫 Connect
