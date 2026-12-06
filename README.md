@@ -1,4 +1,4 @@
-[🇧🇷 Versão em Português](./README.pt-br.md)
+[🇧🇷 Versão em Português](README_pt.md)
 
 # Hi, I'm Felipe 👋
 
