@@ -1,107 +1,36 @@
-> 🇧🇷 This README is also available in Portuguese [here](README_pt.md)
+[🇧🇷 Versão em Português](./README.pt-br.md)
 
 # Hi, I'm Felipe 👋
 
-<div id="badges">
-  <a href="https://linkedin.com/in/felipe-fr">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+Python developer focused on building reliable automation tools, backend integrations, and AI-powered applications that solve real-world problems. I prioritize modular architecture, resilience, and fault-tolerant systems.
 
 ---
 
-## About Me
+### 🚀 Featured Project
 
-I'm a Python developer passionate about building reliable software, automation tools, and AI-powered applications that solve real-world problems.
+**[CourseRecommender-AI](https://github.com/felipe-f-rocha/CourseRecommender-AI)**  
+An AI-powered course recommendation platform built for speed and reliability. It curates real online courses based on user interests while ensuring every suggested link is live.
 
-My work focuses on creating maintainable, scalable, and resilient systems by combining modern Python development with practical artificial intelligence.
-
-### What I build
-
-* 🤖 AI-powered applications
-* ⚙️ Automation tools
-* 🔌 REST API integrations
-* 🚀 Backend systems
-* 📊 Data processing pipelines
-* 🛡️ Reliable and fault-tolerant software
-
-### Current interests
-
-* Google Gemini & Generative AI
-* Concurrent and parallel programming
-* Backend architecture
-* API integrations
-* Software reliability
-* Open source development
+* **Core Stack:** Python, Google Gemini API, Streamlit, `ThreadPoolExecutor`
+* **Engineering Highlights:** Parallel URL validation, resilient fallback mechanisms, modular design, and automated testing.
 
 ---
 
-## Technologies
+### 🛠️ Tech Stack
 
-### Main Stack
-
-* Python
-* Streamlit
-* Requests
-* Concurrent Programming
-* ThreadPoolExecutor
-* Generative AI
-* Git & GitHub
+* **Languages:** Python
+* **AI & Integrations:** Google Gemini, Generative AI, `Requests`
+* **Tools & Workflow:** Streamlit, Automated Testing, Git & GitHub
 
 ---
 
-## Open Source
+### 🌍 Open Source
 
-I actively contribute to open source projects within the Python ecosystem.
-
-My contributions include:
-
-* ✅ Bug fixes
-* ✅ Code improvements
-* ✅ Documentation enhancements
-* ✅ Merged Pull Requests in community projects
-
-I'm always interested in contributing to projects related to:
-
-* Python
-* AI
-* Developer tools
-* Automation
-* Backend development
-
-I enjoy learning from large codebases while helping improve software used by developers worldwide.
-
+I actively contribute to the Python ecosystem with bug fixes, documentation updates, and code improvements—with merged PRs in community projects such as **Zettlr**.
 ---
 
-## Featured Project
+### 📫 Connect
 
-# 🚀 CourseRecommender-AI
-
-An intelligent course recommendation platform powered by Generative AI.
-
-It recommends real online courses based on user interests, validates links in parallel, and provides reliable results through resilient fallback mechanisms.
-
-### Highlights
-
-* 🤖 Google Gemini integration
-* ⚡ Parallel link validation using ThreadPoolExecutor
-* 🔄 Smart fallback system
-* ✅ URL verification before recommendation
-* 🏗️ Modular architecture
-* 🧪 Automated testing
-* 🎯 Focus on reliability and user experience
-
-👉 **Repository:** https://github.com/felipe-f-rocha/CourseRecommender-AI
-
----
-
-## GitHub
-
-* 💻 Building practical software with Python
-* 🌱 Continuously improving through open source
-* 🚀 Always working on new projects and learning modern technologies
-
-Feel free to explore my repositories or connect with me on LinkedIn.
-
----
-![LeetCode Stats](https://leetcard.jacoblin.cool/FelipeFernandesDr?theme=dark&font=JetBrains%20Mono)
+* **LinkedIn:** [linkedin.com/in/felipe-fr](https://www.linkedin.com/in/felipe-fr)
+* **Email:** felifr.dev@gmail.com
+* **Repositories:** [github.com/felipe-f-rocha?tab=repositories](https://github.com/felipe-f-rocha?tab=repositories)
