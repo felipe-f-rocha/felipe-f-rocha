@@ -1,112 +1,37 @@
-> 🇺🇸 Este README também está disponível em inglês [aqui](README.md)
+[🇺🇸 English Version](README.md)
 
 # Olá, eu sou o Felipe 👋
 
-<div id="badges">
-  <a href="https://linkedin.com/in/felipe-fr">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-</div>
+Desenvolvedor Python focado na criação de ferramentas de automação confiáveis, integrações de backend e aplicações com IA que resolvem problemas reais. Priorizo arquitetura modular, resiliência e sistemas tolerantes a falhas.
 
 ---
 
-## Sobre mim
+### 🚀 Projeto em Destaque
 
-Sou desenvolvedor Python apaixonado por criar software confiável, ferramentas de automação e aplicações com Inteligência Artificial que resolvem problemas reais.
+**[CourseRecommender-AI](https://github.com/felipe-f-rocha/CourseRecommender-AI)**  
+Uma plataforma de recomendação de cursos com IA construída para velocidade e confiabilidade. Faz a curadoria de cursos online reais com base nos interesses do usuário, garantindo que todos os links sugeridos estejam ativos.
 
-Meu trabalho é voltado para o desenvolvimento de sistemas escaláveis, resilientes e de fácil manutenção, combinando desenvolvimento moderno em Python com aplicações práticas de IA.
-
-### O que eu desenvolvo
-
-* 🤖 Aplicações com Inteligência Artificial
-* ⚙️ Ferramentas de automação
-* 🔌 Integração de APIs REST
-* 🚀 Sistemas backend
-* 📊 Processamento de dados
-* 🛡️ Software confiável e tolerante a falhas
-
-### Interesses atuais
-
-* Google Gemini e IA Generativa
-* Programação concorrente e paralela
-* Arquitetura de backend
-* Integração de APIs
-* Confiabilidade de software
-* Desenvolvimento Open Source
+- **Stack Principal:** Python, Google Gemini API, Streamlit, `ThreadPoolExecutor`
+- **Destaques de Engenharia:** Validação paralela de URLs, mecanismos resilientes de fallback, design modular e testes automatizados.
 
 ---
 
-## Tecnologias
+### 🛠️ Tech Stack
 
-### Stack principal
-
-* Python
-* Streamlit
-* APIs REST
-* Requests
-* Programação Concorrente
-* ThreadPoolExecutor
-* IA Generativa
-* Git & GitHub
-
-### Atualmente estudando
-
-* Machine Learning
-* Fundamentos de Cibersegurança
-* Arquitetura de Software
-* Colaboração avançada em projetos Open Source
+- **Linguagens:** Python
+- **IA & Integrações:** Google Gemini, IA Generativa, `Requests`
+- **Ferramentas & Fluxo:** Streamlit, Testes Automatizados, Git & GitHub
 
 ---
 
-## Open Source
+### 🌍 Open Source
 
-Contribuo ativamente para projetos Open Source do ecossistema Python.
-
-Minhas contribuições incluem:
-
-* ✅ Correção de bugs
-* ✅ Melhorias de código
-* ✅ Aprimoramento de documentação
-* ✅ Pull Requests aceitos em projetos da comunidade
-
-Tenho interesse em contribuir para projetos relacionados a:
-
-* Python
-* Inteligência Artificial
-* Ferramentas para desenvolvedores
-* Automação
-* Desenvolvimento Backend
-
-Gosto de explorar bases de código bem estruturadas, aprender com desenvolvedores experientes e ajudar a melhorar softwares utilizados por pessoas ao redor do mundo.
+Contribuo ativamente com o ecossistema Python por meio de correções de bugs, melhorias de código e atualizações de documentação — com PRs aceitos em projetos da comunidade, como o **Zettlr**.
 
 ---
 
-## Projeto em Destaque
+### 📫 Contato
 
-# 🚀 CourseRecommender-AI
-
-Plataforma inteligente de recomendação de cursos desenvolvida com Inteligência Artificial Generativa.
-
-O sistema recomenda cursos reais com base nos interesses do usuário, valida os links em paralelo e garante resultados confiáveis por meio de mecanismos de fallback resilientes.
-
-### Principais recursos
-
-* 🤖 Integração com Google Gemini
-* ⚡ Validação paralela de links utilizando ThreadPoolExecutor
-* 🔄 Sistema inteligente de fallback
-* ✅ Verificação de URLs antes da recomendação
-* 🏗️ Arquitetura modular
-* 🧪 Testes automatizados
-* 🎯 Foco em confiabilidade e experiência do usuário
-
-👉 **Repositório:** https://github.com/felipe-f-rocha/CourseRecommender-AI
-
----
-
-## GitHub
-
-* 💻 Desenvolvendo software prático com Python
-* 🌱 Evoluindo continuamente por meio do Open Source
-* 🚀 Sempre criando novos projetos e aprendendo tecnologias modernas
-
-Sinta-se à vontade para explorar meus repositórios ou entrar em contato pelo LinkedIn.
+- **LinkedIn:** [linkedin.com/in/felipe-fr](https://www.linkedin.com/in/felipe-fr)
+- **E-mail:** felifr.dev@gmail.com
+- **Repositórios:** [github.com/felipe-f-rocha?tab=repositories](https://github.com/felipe-f-rocha?tab=repositories)
